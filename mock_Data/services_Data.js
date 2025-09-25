@@ -20,7 +20,7 @@ export const services = {
         },
         {
             title: "Oracle Application Services",
-            desc: "Reduce costs and increase agility"
+            desc: "Harness the full potential of SAP cloud ERP solutions"
         },
     ]
 }
